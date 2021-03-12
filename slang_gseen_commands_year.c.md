@@ -1,5 +1,7 @@
 # slang_gseen_commands_year.c
 
+_This is a modification for gseen.mod for Eggdrop._
+
 Two changes:
 * adds (missing?) `%Y` (year) in format strings for last seen time (`<?stime/?>`) and last request time (`<?rtime/?>`)
 * fixes hardcoded buffer size
