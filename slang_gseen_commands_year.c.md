@@ -2,7 +2,7 @@
 
 _This is a modification for gseen.mod for Eggdrop._
 
-Two changes:
+Changes:
 * adds (missing?) `%Y` (year) in format strings for last seen time (`<?stime/?>`) and last request time (`<?rtime/?>`)
 * fixes hardcoded buffer size
 
