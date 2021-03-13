@@ -1,7 +1,8 @@
 [[chmodfix.pl]]  
 [[cidr.pl]]  
 [[decode-gpg-packets.pl]]  
-[[tvp.pl]]
+[[tvp.pl]]  
+[[tester.tcl]]
 
 [[eggdrop_1.6.20_handlen15.h]]  
 [[eggdrop_1.6.21_handlen15.h]]  
