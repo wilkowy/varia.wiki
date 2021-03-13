@@ -1,6 +1,6 @@
 # cidr.pl
 
-**CIDR calculator** (IPv4 only)
+## **CIDR calculator** (_IPv4 only_)
 
 Options:
 - `cidr.pl -v <ip>` - validate IP's correctness
