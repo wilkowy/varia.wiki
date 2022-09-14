@@ -1,4 +1,4 @@
-# slang_gseen_commands_year.c
+# slang_gseen_commands.c
 
 _This is a modification for gseen.mod (1.1.1 dev3) for Eggdrop._
 
