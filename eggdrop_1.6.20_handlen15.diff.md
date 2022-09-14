@@ -1,4 +1,4 @@
-# eggdrop_1.6.20_handlen15.h
+# eggdrop.h
 
 _This is a modification for Eggdrop 1.6.20 only._
 
