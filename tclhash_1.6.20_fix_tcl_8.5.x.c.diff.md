@@ -1,4 +1,4 @@
-# tclhash_1.6.20_fix_tcl_8.5.x.c
+# tclhash.c
 
 _This is a modification for Eggdrop 1.6.20 only._
 
