@@ -1,4 +1,4 @@
-# tcl_1.6.21_fix_async_events.c
+# tcl.c
 
 _This is a modification for Eggdrop 1.6.21 only._
 
